@@ -38,7 +38,7 @@
 
 📊 仪表盘 · 📦 商单与模板 · ✅ 待办日历 · 💰 账单 · 🏢 品牌 · 🎁 资产库 · 📈 数据统计 · 📋 操作日志 · 📱 Android 客户端
 
-[🔗 在线体验](https://ficp.fun/s/qSW5Wh/) · [📖 源码](https://github.com/Panda-995/KOLFlow) · [📝 使用教程](https://post.smzdm.com/p/a6zg63m0/)
+[🔗 在线体验](https://kolflow.hicp.fun/) · [📖 源码](https://github.com/Panda-995/KOLFlow) · [📝 使用教程](https://post.smzdm.com/p/a6zg63m0/)
 
 ---
 
@@ -80,9 +80,9 @@ docker run -d --name soundleaf -p 8780:8780 \
 | 项目 | 说明 | 语言 | ⭐ |
 | :--- | :--- | :--- | ---: |
 | [obsidian-dashboard](https://github.com/Panda-995/obsidian-dashboard) | Obsidian 零配置仪表盘，自动扫库统计写作数据并出可视化 | CSS | 59 |
-| [ai-writing-assistant](https://github.com/Panda-995/ai-writing-assistant) | 妙笔生花 · AI 写作助手，从纠错到逻辑重构的全方位建议 | TypeScript | 31 |
-| [github-search-mirror](https://github.com/Panda-995/github-search-mirror) | GitHub 搜索镜像站，带 AI 摘要、翻译、收藏夹和评论 | TypeScript | 20 |
-| [StarKids](https://github.com/Panda-995/StarKids) | 给女儿写的家庭任务积分系统，游戏化养好习惯 | TypeScript | 12 |
+| [ai-writing-assistant](https://github.com/Panda-995/ai-writing-assistant) | 妙笔生花 · AI 写作助手，从纠错到逻辑重构的全方位建议 | TypeScript | 32 |
+| [github-search-mirror](https://github.com/Panda-995/github-search-mirror) | GitHub 搜索镜像站，带 AI 摘要、翻译、收藏夹和评论 | TypeScript | 22 |
+| [StarKids](https://github.com/Panda-995/StarKids) | 给女儿写的家庭任务积分系统，游戏化养好习惯 | TypeScript | 14 |
 | [wechat-editor](https://github.com/Panda-995/wechat-editor) | 公众号像素风 Markdown 编辑器，内置 Gemini 助手 | TypeScript | 9 |
 
 ### Docker 化与自托管
@@ -90,7 +90,7 @@ docker run -d --name soundleaf -p 8780:8780 \
 | 项目 | 说明 | 语言 | ⭐ |
 | :--- | :--- | :--- | ---: |
 | [animal-world-cup](https://github.com/Panda-995/animal-world-cup) | 动物世界杯 Docker 化版，GHCR latest 多架构镜像 | HTML | 10 |
-| [ZenTools](https://github.com/Panda-995/ZenTools) | 免费、隐私优先的在线工具箱，Docker 双架构 | HTML | 2 |
+| [ZenTools](https://github.com/Panda-995/ZenTools) | 免费、隐私优先的在线工具箱，Docker 双架构 | HTML | 3 |
 | [LikeGirlSite](https://github.com/Panda-995/LikeGirlSite) | LikeGirlSite 的 Docker + SQLite 部署版 | JavaScript | 2 |
 | [Treasure-Docker](https://github.com/Panda-995/Treasure-Docker) | Treasure 的 Docker 打包版，游戏逻辑原样不动 | JavaScript | 2 |
 | [perler-beads](https://github.com/Panda-995/perler-beads) | 拼豆图纸生成器，适配 Docker 与 NAS 部署 | TypeScript | 1 |
