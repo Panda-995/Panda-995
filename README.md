@@ -20,58 +20,43 @@
 
 ## ⭐ 精选项目
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 📦 KOLFlow · 达人商单管理系统
 
-<h3 align="center">📦 KOLFlow</h3>
-<p align="center"><b>达人商单流管理系统</b></p>
-
+<div align="center">
 <img src="https://raw.githubusercontent.com/Panda-995/KOLFlow/main/public/github.png" alt="KOLFlow" width="100%">
+</div>
 
-<p align="center">商单详情是主数据，往下自动同步待办、账单和资产；账单资产也能单独存在，删它不会反向动商单。</p>
+> 商单详情是主数据，往下自动同步待办、账单和资产；账单资产也能单独存在，删它不会反向动商单。
 
-<p align="center">📊 仪表盘 · 📦 商单模板 · ✅ 待办日历 · 💰 账单<br>🏢 品牌 · 🎁 资产库 · 📈 数据统计 · 📋 操作日志 · 📱 Android</p>
+- **一条主线** —— 建单、跟进、结算都挂在商单详情上，不用在三个页面之间对账
+- **数据不连坐** —— 账单和资产可以脱离商单独立存在，删账单不会动商单本身
+- **模块齐全** —— 仪表盘 · 商单模板 · 待办日历 · 账单 · 品牌 · 资产库 · 数据统计 · 操作日志，另有 Android 客户端
 
-<p align="center">
-<a href="https://kolflow.hicp.fun/"><b>🌐 官网</b></a> ·
-<a href="https://github.com/Panda-995/KOLFlow">📖 源码</a> ·
-<a href="https://post.smzdm.com/p/a6zg63m0/">📝 教程</a>
-</p>
+<div align="center">
 
-</td>
-<td width="50%" valign="top">
+**[🌐 官网](https://kolflow.hicp.fun/)** · [📖 源码](https://github.com/Panda-995/KOLFlow) · [📝 使用教程](https://post.smzdm.com/p/a6zg63m0/)
 
-<h3 align="center">🍃 Soundleaf · 声页</h3>
-<p align="center"><b>自托管小说有声化工作室</b></p>
+</div>
 
+---
+
+### 🍃 Soundleaf · 声页（小说有声化工作室）
+
+<div align="center">
 <img src="https://raw.githubusercontent.com/Panda-995/Soundleaf/main/output/ui/01-library.png" alt="Soundleaf" width="100%">
+</div>
 
-<p align="center">丢一本 TXT/EPUB 进去，出来一本带章节导航的 M4B 有声书。全程自托管，不用 GPU，不用特权容器。</p>
-
-<p align="center">🔊 读音词典 · 🎭 角色音色 · 🎚️ 响度归一化 · 📦 M4B 导出</p>
-
-<p align="center">
-<a href="https://soundleaf.kicp.fun/"><b>🌐 官网</b></a> ·
-<a href="https://github.com/Panda-995/Soundleaf">📖 源码</a>
-</p>
-
-</td>
-</tr>
-</table>
-
-### 🍃 Soundleaf 的四个关键设计
+> 丢一本 TXT/EPUB 进去，出来一本带章节导航的 M4B 有声书。全程自托管，不用 GPU，不用特权容器。
 
 - **读音词典** —— 在正文里划选一个词，直接改多音字、人名、地名的读音，原文一个字都不动
-- **片段级重生成** —— 改完某一句，只重合成那几秒再拼回章节里，其余片段原地不动
-- **角色音色与情绪** —— 引号内对白走角色音色，引号外叙述回旁白，21 种情绪风格，旁白恒为旁白
-- **响度归一化与 M4B 导出** —— 每段合成后对齐统一响度，导出 AAC + 章节导航 + 书名作者封面元数据
+- **片段级重生成** —— 改完某一句只重合成那几秒再拼回章节，其余片段原地不动
+- **角色音色与响度** —— 引号内对白走角色音色、引号外回旁白，21 种情绪风格，导出前统一响度并封装 M4B 章节导航
 
-```sh
-docker run -d --name soundleaf -p 8780:8780 \
-  -v /path/to/data:/data \
-  ghcr.io/panda-995/soundleaf:latest
-```
+<div align="center">
+
+**[🌐 官网](https://soundleaf.kicp.fun/)** · [📖 源码](https://github.com/Panda-995/Soundleaf) · [🐳 部署文档](https://github.com/Panda-995/Soundleaf#docker-%E9%83%A8%E7%BD%B2)
+
+</div>
 
 ---
 
